@@ -30,7 +30,6 @@ The strategy does best when rates move in a clear direction. Over 2018 to 2021, 
 
 ```bash
 pip install numpy pandas scipy statsmodels yfinance matplotlib
-mkdir -p data && mv DGS*.csv data/
 jupyter notebook "Nelson-Siegel_Diebold-Li_VAR_Bond_ETF_Strategy_organized (2).ipynb"
 ```
 
